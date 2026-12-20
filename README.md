@@ -3,7 +3,11 @@
 </h1>
 
 <p align="center">
-  I build native Mac apps, tools for coding agents, and interactive things for the web.
+  I build native apps and tools for AI agents.
+</p>
+
+<p align="center">
+  <a href="https://orrisdev.com/"><strong>OrrisDev</strong></a> · A native iPad IDE for remote dev containers
 </p>
 
 ## Selected projects
@@ -14,14 +18,14 @@ An independent SiriusXM player for macOS with media keys, favorites, and a compa
 
 [Download for Mac →](https://canis97.com/)
 
-### [split-flap-elements](https://github.com/gabeosx/split-flap-elements)
+### [Agent Skills](https://github.com/gabeosx/agent-skills)
 
-Accessible, dependency-free Web Components for building animated displays inspired by mechanical departure boards.
+Reusable skills for writing, design, development environments, and working with transcripts.
 
-[Try the playground →](https://gabeosx.github.io/split-flap-elements/playground/)
+[Browse the skills →](https://github.com/gabeosx/agent-skills#readme)
 
-### [skx](https://github.com/gabeosx/skx)
+### [Dots Phone](https://github.com/gabeosx/dot-phone-plugin)
 
-A command-line tool to discover, install, and manage skills for Codex, Claude Code, and Gemini CLI.
+An independent phone-calling plugin for OpenAI Dots that prepares a call, handles it, and reports back.
 
-[Explore the Agent Skills Directory →](https://skillindex.dev/) · [Browse my Agent Skills →](https://github.com/gabeosx/agent-skills)
+[Watch the demo →](https://phone.gabea.nyc/demo/)
